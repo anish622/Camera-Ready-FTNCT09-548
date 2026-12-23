@@ -1,0 +1,7 @@
+Model,Folds,CV Acc (mean±std %),CV Macro-F1 (%)
+DenseNet121,5,87.52 ± 5.23,85.66 ± 7.68
+EfficientNetB0,5,87.52 ± 4.50,85.17 ± 6.74
+MobileNetV2,5,87.51 ± 5.72,84.47 ± 8.25
+ResNet50,5,85.74 ± 6.94,84.23 ± 9.09
+Xception,5,84.49 ± 4.84,83.58 ± 5.16
+InceptionV3,5,84.44 ± 5.91,83.02 ± 6.66

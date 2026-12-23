@@ -1,0 +1,31 @@
+# Trained models (too large for GitHub; attach to a Release instead)
+*.keras
+*.h5
+*.weights.h5
+
+# Datasets (download from the links in README.md)
+data/
+dataset/
+dataset_clean/
+archive*/
+ARECANUT-DATASET-main/
+final_screened_test_dataset/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editor and tool folders
+.vscode/
+.idea/
+.qodo/
+.github/modernize/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

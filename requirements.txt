@@ -1,0 +1,11 @@
+# Tested with Python 3.12.10 on Windows 11 (CPU only)
+tensorflow==2.21.0
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+Pillow
+opencv-python
+ImageHash

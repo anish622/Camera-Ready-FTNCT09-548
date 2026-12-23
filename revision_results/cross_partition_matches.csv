@@ -1,0 +1,2 @@
+image_1,image_2,class_1,class_2,group_1,group_2,partition_1,partition_2,hash_distance,cross_partition
+C:\Users\ASUS\Downloads\archive (5)\dataset\train\5\Mahali_Koleroga_original_7145.jpg_e923c71f-f5b3-42ff-b377-b8de802598c0.jpg,C:\Users\ASUS\Downloads\archive (5)\dataset\train\5\Mahali_Koleroga_original_761.jpg_22ecf465-a4f4-4fac-9080-fbe989c41cf8.jpg,5,5,5::7145,5::761,held_out_test,development,2,True
